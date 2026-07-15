@@ -1,0 +1,653 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#111;
+color:white;
+
+}
+
+header{
+
+position:fixed;
+width:100%;
+top:0;
+left:0;
+z-index:999;
+
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 80px;
+
+}
+
+.logo{
+
+font-size:24px;
+font-weight:bold;
+color:#D4A017;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+
+}
+
+nav ul li{
+
+margin-left:40px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#D4A017;
+
+}
+
+.hero{
+
+height:100vh;
+
+background:url("../img/portada.jpg") center center/cover;
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.overlay{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.55);
+
+}
+
+.contenido{
+
+position:relative;
+
+text-align:center;
+
+width:800px;
+
+}
+
+.contenido h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.contenido p{
+
+font-size:20px;
+
+line-height:35px;
+
+margin-bottom:40px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:18px 45px;
+
+background:#D4A017;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+background:#b98b10;
+
+}
+.btnLogout{
+
+    background:#b22222;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+
+}
+
+.btnLogout:hover{
+
+    background:#8b0000;
+
+}
+.saludo{
+
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    margin-top:15px;
+
+}
+header{
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    background: rgba(18, 44, 52, 0.95);
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,.4);
+
+}
+nav{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 60px;
+
+}
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+nav ul li a:hover{
+
+    color:#d4af37;
+
+}
+body{
+
+    padding-top:90px;
+
+}
+header{
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    background: rgba(8,25,33,0.95);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 1000;
+
+    box-shadow: 0px 3px 15px rgba(0,0,0,.4);
+
+}
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 50px;
+
+}
+.logo h2{
+
+    color:white;
+
+    margin:0;
+
+    font-size:28px;
+
+}
+
+.logo p{
+
+    margin-top:5px;
+
+    color:#d4af37;
+
+}
+nav ul{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+nav ul li a:hover{
+
+    color:#d4af37;
+
+}
+.btnLogout{
+
+    background:#b22222;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    color:white !important;
+
+    transition:.3s;
+
+}
+.btnLogout:hover{
+
+    background:#8b0000;
+
+}
+body{
+
+    padding-top:110px;
+
+}
+table{
+
+    width:90%;
+
+    margin:auto;
+
+    border-collapse:collapse;
+
+    background:white;
+
+}
+
+th{
+
+    background:#14532d;
+
+    color:black;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:black;
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+.btnEditar{
+
+    background:#f4b400;
+
+    color:white;
+
+    padding:8px 15px;
+
+    border-radius:6px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.btnEditar:hover{
+
+    background:#d89b00;
+
+}
+.btnEliminar{
+
+    background:#dc3545;
+
+    color:white;
+
+    padding:8px 15px;
+
+    border-radius:6px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    margin-left:8px;
+
+}
+
+.btnEliminar:hover{
+
+    background:#b02a37;
+
+}
+.mensaje{
+
+    width:80%;
+
+    margin:20px auto;
+
+    padding:12px;
+
+    text-align:center;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+.success{
+
+    background:#d4edda;
+
+    color:#155724;
+
+    border:1px solid #c3e6cb;
+
+}
+
+.error{
+
+    background:#f8d7da;
+
+    color:#721c24;
+
+    border:1px solid #f5c6cb;
+
+}
+
+.impacto{
+
+    padding:90px 10%;
+
+    background:#f8faf8;
+
+    text-align:center;
+
+}
+
+.impacto h2{
+
+    font-size:40px;
+
+    color:#14532d;
+
+    margin-bottom:15px;
+
+}
+
+.subtitulo{
+
+    max-width:800px;
+
+    margin:auto;
+
+    color:#555;
+
+    margin-bottom:50px;
+
+    font-size:18px;
+
+}
+
+.cards{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    color:#14532d;
+
+    margin:20px 0 10px;
+
+}
+
+.card p{
+
+    padding:0 20px 25px;
+
+    color:#555;
+
+    line-height:1.7;
+
+}
+
+.hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("../img/choco.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.hero-overlay{
+
+    width:100%;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero-text{
+
+    width:75%;
+
+    margin:auto;
+
+}
+
+.hero h1{
+
+    font-size:70px;
+
+    margin-bottom:25px;
+
+    font-weight:800;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.btnHero{
+
+    display:inline-block;
+
+    background:#22C55E;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:.4s;
+
+}
+
+.btnHero:hover{
+
+    background:#14532D;
+
+    transform:scale(1.05);
+
+}

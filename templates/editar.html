@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Editar Usuario</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='img/favicon.ico') }}">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<h1>Editar Usuario</h1>
+
+<form action="/actualizar/{{ usuario[0] }}" method="POST">
+
+<label>Nombre</label>
+<input type="text" name="nombre" value="{{ usuario[1] }}" required>
+
+<label>Usuario</label>
+<input type="text" name="usuario" value="{{ usuario[2] }}" required>
+
+<label>Correo</label>
+<input type="email" name="correo" value="{{ usuario[3] }}" required>
+
+<button type="submit">
+Guardar cambios
+</button>
+
+</form>
+
+<br>
+
+<a href="/usuarios">
+<button type="button">
+Volver
+</button>
+</a>
+
+</div>
+
+</body>
+</html>
